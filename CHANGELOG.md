@@ -7,6 +7,26 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.0.1] - 2026-11-18
+
+### Added
+- **Full Folder Sharing**:
+  - Ability to generate shareable links for entire folders (`inode/directory`) directly from File Manager and breadcrumb navigation.
+  - Interactive subfolder navigation inside public links (`/s/<token>/?sub=...`) with strict path traversal isolation.
+  - Per-file high-speed downloads via Nginx `X-Accel-Redirect` and full folder `.zip` downloads via on-the-fly streaming.
+  - Inline media playback and preview inside shared folders.
+- **Dedicated Public Downloads Portal (`/downloads/`)**:
+  - New public portal listing all currently active shared files and folders.
+  - Real-time search filter and category chips (*All*, *Folders*, *Videos*, *Photos*, *Archives*, *Documents*).
+  - One-click direct downloads, item page preview, and copy link with toast feedback.
+  - Real-time administrative toggle in **Shared Links** (`/dashboard/links/`) to enable or disable the public downloads portal at any time.
+  - Styled notice page (`downloads_disabled.html`) shown when portal is turned off.
+- **UI & Experience Improvements**:
+  - Added loading ring *preloader* to language switcher (**EN-US / PT-BR**) across all public pages (`/downloads/`, `/s/<token>/`, `/link-expired/`).
+  - Upgraded system-wide version badges and footers to `v1.0.1`.
+
+---
+
 ## [1.0.0] - 2026-11-12
 
 ### Added

@@ -3,8 +3,8 @@
 [Read in English](README.md)
 
 **Repositório**: [https://github.com/thalisonnunes20/pombo](https://github.com/thalisonnunes20/pombo)  
-**Imagem Docker**: `ghcr.io/thalisonnunes20/pombo:latest` (ou `:v1.0.0`)  
-**Versão**: `v1.0.0` | **Status**: Pronto para Produção | **Licença**: MIT
+**Imagem Docker**: `ghcr.io/thalisonnunes20/pombo:latest` (ou `:v1.0.1`)  
+**Versão**: `v1.0.1` | **Status**: Pronto para Produção | **Licença**: MIT
 
 O Pombo CDN é um sistema auto-hospedado, leve e de alta performance para distribuição de arquivos, CDN e compartilhamento seguro, empacotado em um contêiner único (*All-in-One* Docker). Desenvolvido para velocidade e simplicidade, combina o poder do Nginx `X-Accel-Redirect` para streaming direto do disco com o Django 5.1, um painel administrativo moderno em tons de cinza escuro neutro, suporte flexível a banco de dados (SQLite nativo com modo WAL ou PostgreSQL/MySQL externo), regras avançadas de expiração de links e sistema completo de logs de auditoria.
 
@@ -371,6 +371,12 @@ tar -czvf uploads_backup.tar.gz storage/uploads/
 ## Histórico de Versões
 
 Consulte o arquivo [CHANGELOG.md](CHANGELOG.md) para o histórico detalhado de todas as alterações.
+
+### `v1.0.1` (Compartilhamento de Pastas & Central de Downloads)
+- Links compartilháveis de pastas inteiras com navegação em subpastas, download individual via Nginx e download completo em `.zip` via streaming direto.
+- Central pública de downloads (`/downloads/`) com pesquisa, filtros por categoria e downloads diretos com 1 clique.
+- Botão no painel para ativar ou desativar a central pública de downloads em tempo real.
+- Tela de carregamento (*preloader*) com animação na troca de idiomas em todas as páginas públicas.
 
 ### `v1.0.0` (Lançamento Oficial de Produção)
 - Contêiner All-in-One com Nginx, Gunicorn, Django 5.1 e Supervisor.

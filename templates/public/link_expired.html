@@ -61,9 +61,13 @@
       {{ t.expired_footer_hint }}
     </div>
 
-    <div class="lang-switcher">
+    <div class="lang-switcher" style="justify-content: center; margin-bottom: 20px;">
       <a href="{% url 'set_language' 'en' %}" onclick="handleLangSwitch(event, this.href)" class="lang-btn {% if current_lang == 'en' %}active{% endif %}">EN-US</a>
       <a href="{% url 'set_language' 'pt-br' %}" onclick="handleLangSwitch(event, this.href)" class="lang-btn {% if current_lang == 'pt-br' %}active{% endif %}">PT-BR</a>
+    </div>
+
+    <div style="text-align: center; font-size: 11px; color: #475569; font-family: monospace;">
+      Powered by Pombo CDN &bull; v1.0.1
     </div>
   </div>
 

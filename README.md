@@ -3,8 +3,8 @@
 [Read in Portuguese (Brasil)](README.pt-br.md)
 
 **Repository**: [https://github.com/thalisonnunes20/pombo](https://github.com/thalisonnunes20/pombo)  
-**Docker Image**: `ghcr.io/thalisonnunes20/pombo:latest` (or `:v1.0.0`)  
-**Version**: `v1.0.0` | **Status**: Production Ready | **License**: MIT
+**Docker Image**: `ghcr.io/thalisonnunes20/pombo:latest` (or `:v1.0.1`)  
+**Version**: `v1.0.1` | **Status**: Production Ready | **License**: MIT
 
 Pombo CDN is a self-hosted, lightweight, and high-performance content delivery network (CDN), file delivery, and distribution system packaged in a single all-in-one Docker container. Designed for speed and simplicity, it pairs Nginx `X-Accel-Redirect` for direct-to-disk line-speed streaming with Django 5.1, an intuitive dark-themed management dashboard, flexible database support (out-of-the-box SQLite with WAL mode, or external PostgreSQL/MySQL), granular link expiration rules, and a full built-in audit log.
 
@@ -369,6 +369,12 @@ tar -czvf uploads_backup.tar.gz storage/uploads/
 ## Version History
 
 See [CHANGELOG.md](CHANGELOG.md) for full release details.
+
+### `v1.0.1` (Folders & Public Downloads Portal)
+- Shareable links for entire folders with interactive subfolder browsing, per-file Nginx line-speed downloads, and on-the-fly streaming `.zip` downloads.
+- Dedicated Public Downloads Portal (`/downloads/`) with search, category filtering, and 1-click direct downloads.
+- Real-time administrative toggle in dashboard to enable/disable the public downloads portal.
+- Animated loading ring preloader integrated on language switching across all public link pages.
 
 ### `v1.0.0` (Official Production Release)
 - All-in-one Docker container with Nginx, Gunicorn, Django 5.1, and Supervisor.
